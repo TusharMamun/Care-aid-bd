@@ -1,0 +1,227 @@
+[
+  {
+    "id": "svc6",
+    "category": "Child Care",
+    "icon": "🌙",
+    "title": "Night Nanny / Overnight Care",
+    "age_group": "0 - 2 years",
+    "description": "Overnight feeding, soothing, and diaper changes so parents can rest.",
+    "price": {
+      "amount": 28,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/4641826/pexels-photo-4641826.jpeg?w=600&auto=compress",
+    "image_alt": "Baby sleeping peacefully in crib at night"
+  },
+  {
+    "id": "svc7",
+    "category": "Child Care",
+    "icon": "🤒",
+    "title": "Sick Child Care",
+    "age_group": "1 - 12 years",
+    "description": "Isolation room care for mild illnesses when parents cannot take leave.",
+    "price": {
+      "amount": 22,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/4046994/pexels-photo-4046994.jpeg?w=600&auto=compress",
+    "image_alt": "Child resting in bed with teddy bear"
+  },
+  {
+    "id": "svc8",
+    "category": "Child Care",
+    "icon": "🧳",
+    "title": "Holiday Camp",
+    "age_group": "4 - 12 years",
+    "description": "Full-day activities during school breaks: sports, coding, baking, and nature walks.",
+    "price": {
+      "amount": 18,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/8612949/pexels-photo-8612949.jpeg?w=600&auto=compress",
+    "image_alt": "Children playing outdoor activities at summer camp"
+  },
+  {
+    "id": "svc9",
+    "category": "Child Care",
+    "icon": "🎓",
+    "title": "Preschool Readiness Program",
+    "age_group": "2.5 - 4 years",
+    "description": "Structured 3-hour sessions to build independence, phonics, and social skills.",
+    "price": {
+      "amount": 20,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/1206101/pexels-photo-1206101.jpeg?w=600&auto=compress",
+    "image_alt": "Toddler playing with colorful building blocks"
+  },
+  {
+    "id": "svc10",
+    "category": "Child Care",
+    "icon": "♿",
+    "title": "Special Needs Support",
+    "age_group": "2 - 16 years",
+    "description": "1:1 care for children with autism, Down syndrome, or physical disabilities.",
+    "price": {
+      "amount": 32,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/3768146/pexels-photo-3768146.jpeg?w=600&auto=compress",
+    "image_alt": "Caregiver assisting child with special needs"
+  },
+  {
+    "id": "svc11",
+    "category": "Elderly Care",
+    "icon": "🏥",
+    "title": "Hospital Sitting",
+    "age_group": "60+ years",
+    "description": "Companion stays with your loved one during hospital stays, assists with meals and communication.",
+    "price": {
+      "amount": 24,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600&auto=format",
+    "image_alt": "Caregiver with elderly patient in hospital room"
+  },
+  {
+    "id": "svc12",
+    "category": "Elderly Care",
+    "icon": "🚿",
+    "title": "Personal Care Assistance",
+    "age_group": "65+ years",
+    "description": "Help with bathing, grooming, toileting, and dressing — with dignity and patience.",
+    "price": {
+      "amount": 26,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/7551661/pexels-photo-7551661.jpeg?w=600&auto=compress",
+    "image_alt": "Caregiver assisting senior woman with walking"
+  },
+  {
+    "id": "svc13",
+    "category": "Elderly Care",
+    "icon": "🍽️",
+    "title": "Meal Delivery & Nutrition Monitoring",
+    "age_group": "All adults",
+    "description": "Home-delivered, dietitian-approved meals. Also tracks hydration and weight.",
+    "price": {
+      "amount": 30,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?w=600&auto=compress",
+    "image_alt": "Healthy prepared meals in containers on table"
+  },
+  {
+    "id": "svc14",
+    "category": "Elderly Care",
+    "icon": "📞",
+    "title": "Virtual Wellbeing Check",
+    "age_group": "60+ years",
+    "description": "Daily video call to check mood, remind medication, and spot early concerns.",
+    "price": {
+      "amount": 20,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/8154914/pexels-photo-8154914.jpeg?w=600&auto=compress",
+    "image_alt": "Senior woman video calling on tablet at home"
+  },
+  {
+    "id": "svc15",
+    "category": "Elderly Care",
+    "icon": "🧹",
+    "title": "Light Housekeeping & Errands",
+    "age_group": "All adults",
+    "description": "Dusting, laundry, vacuuming, grocery pickup, and prescription collection.",
+    "price": {
+      "amount": 22,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/6195285/pexels-photo-6195285.jpeg?w=600&auto=compress",
+    "image_alt": "Clean and tidy living room with flowers"
+  },
+  {
+    "id": "svc16",
+    "category": "Elderly Care",
+    "icon": "🚐",
+    "title": "Group Outings",
+    "age_group": "65+ years",
+    "description": "Weekly escorted trips to parks, museums, or cafes — wheelchair accessible.",
+    "price": {
+      "amount": 19,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/7551674/pexels-photo-7551674.jpeg?w=600&auto=compress",
+    "image_alt": "Senior citizens on group outing in garden"
+  },
+  {
+    "id": "svc17",
+    "category": "Elderly Care",
+    "icon": "🧘",
+    "title": "Chair Yoga & Mobility Classes",
+    "age_group": "70+ years",
+    "description": "Gentle seated exercise to improve circulation and joint flexibility.",
+    "price": {
+      "amount": 18,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/7551668/pexels-photo-7551668.jpeg?w=600&auto=compress",
+    "image_alt": "Senior woman doing seated exercise with instructor"
+  },
+  {
+    "id": "svc18",
+    "category": "Both (Intergenerational)",
+    "icon": "📖",
+    "title": "Reading Buddies",
+    "age_group": "Ages 6 & 65+",
+    "description": "Children practice reading aloud with a patient senior listener.",
+    "price": {
+      "amount": 24,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/7551595/pexels-photo-7551595.jpeg?w=600&auto=compress",
+    "image_alt": "Grandfather reading book to young granddaughter"
+  },
+  {
+    "id": "svc19",
+    "category": "Both (Intergenerational)",
+    "icon": "🎨",
+    "title": "Art & Memory Quilting",
+    "age_group": "Ages 8 & 60+",
+    "description": "Seniors and children collaborate on patchwork quilts and art projects.",
+    "price": {
+      "amount": 25,
+      "period": "per hour",
+      "currency": "USD"
+    },
+        "image": "https://images.unsplash.com/photo-1543352634-99a5d50ae78e?w=600&auto=format",
+    "image_alt": "Grandmother and granddaughter painting together"
+  },
+  {
+    "id": "svc20",
+    "category": "Both (Intergenerational)",
+    "icon": "🎹",
+    "title": "Music & Movement",
+    "age_group": "Toddlers & Seniors",
+    "description": "Sing-alongs, rhythm games, and dancing with scarves — led by a music therapist.",
+    "price": {
+      "amount": 28,
+      "period": "per hour",
+      "currency": "USD"
+    },
+    "image": "https://images.pexels.com/photos/4662342/pexels-photo-4662342.jpeg?w=600&auto=compress",
+    "image_alt": "Elderly woman and child playing piano together"
+  }
+]
